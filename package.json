@@ -1,0 +1,20 @@
+{
+  "name": "the-coin-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Surgical anti-phishing, secret-leak protection, and audit logger bot for The Coin (COIN) Discord server.",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.1",
+    "@noble/hashes": "^2.5.1",
+    "discord.js": "^14.18.0"
+  }
+}
